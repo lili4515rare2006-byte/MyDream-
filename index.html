@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تذكيراتي</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1> تذكيراتي </h1>
+
+  <p>أضف رسائلك وخل التطبيق يذكرك كل فترة تختارها</p>
+
+  <input id="msgInput" placeholder="اكتب تذكير جديد...">
+  <button onclick="addMessage()">إضافة</button>
+
+  <h3>⏱️ كل كم دقيقة؟</h3>
+  <input id="timeInput" type="number" value="60">
+
+  <div class="buttons">
+    <button onclick="start()">تشغيل</button>
+    <button onclick="stop()">إيقاف</button>
+  </div>
+
+  <h3>📋 رسائلك:</h3>
+  <ul id="list"></ul>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
